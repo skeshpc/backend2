@@ -1,0 +1,9 @@
+[Unit]
+Description=BuildCorp: revisión de morosidad y mantenciones
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=__APP_USER__
+WorkingDirectory=__APP_DIR__
+ExecStart=__APP_DIR__/.venv/bin/python manage.py procesar_alertas
